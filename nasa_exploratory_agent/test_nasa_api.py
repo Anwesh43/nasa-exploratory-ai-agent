@@ -3,7 +3,7 @@ import time
 nasaApi = NasaAPI()
 
 print("Getting nearest asteroids")
-print(nasaApi.getClosestAsteroidApproach("2025-11-06"))
+print(nasaApi.getAsteroidsNearToEarth("2025-11-06"))
 time.sleep(1)
 
 print("Getting asteroid detail")

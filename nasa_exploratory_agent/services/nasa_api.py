@@ -10,7 +10,7 @@ class NasaAPI:
         self.client = BaseHTTPClient(os.environ["NASA_URL"])
         self.api_key = os.environ["NASA_API_KEY"]
 
-    def getClosestAsteroidApproach(self, date: str):
+    def getAsteroidsNearToEarth(self, date: str):
         response = self.client.getCall(
             f"neo/rest/v1/feed?start_date={date}&end_date={date}&api_key={self.api_key}")
         nearEarthObjects = response["near_earth_objects"]
